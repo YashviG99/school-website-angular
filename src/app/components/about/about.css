@@ -1,0 +1,44 @@
+.about{
+    padding:80px 0;
+    background:#f8f9fa;
+}
+
+.about h5{
+    font-weight:700;
+    letter-spacing:1px;
+    margin-bottom:15px;
+}
+
+.about h2{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.about p{
+    color:#555;
+    line-height:1.8;
+    font-size:17px;
+}
+
+.about img{
+    transition:0.4s ease;
+}
+
+.about img:hover{
+    transform:scale(1.05);
+}
+
+.btn{
+    margin-top:15px;
+    padding:12px 28px;
+}
+
+@media(max-width:768px){
+
+    .about h2{
+        font-size:30px;
+    }
+
+}

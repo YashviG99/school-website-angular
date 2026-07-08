@@ -19,13 +19,25 @@
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+            {
+             "glob": "**/*",
+             "input": "public"
+            },
+            {
+             "glob": "**/*",
+             "input": "src/assets",
+             "output": "assets"
+            }
             ],
             "styles": [
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "node_modules/aos/dist/aos.css",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
               "src/styles.css"
+            ],
+            "scripts": [
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
+              "node_modules/aos/dist/aos.js"
             ],
             "server": "src/main.server.ts",
             "outputMode": "server",
